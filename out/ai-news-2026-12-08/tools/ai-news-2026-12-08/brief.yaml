@@ -1,0 +1,62 @@
+slug: ai-news-2026-12-08
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-12-08, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-12-08'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'Thinking Machines: Inkling 2 Mini input price drops 59% on OpenRouter: $0.06 to $0.02 per 1M
+    tokens. Source: OpenRouter model list, 2026-12-08'
+- id: story-2-price-drop
+  fact: 'NVIDIA: Nemotron 3 Ultra input price drops 50% on OpenRouter: $0.50 to $0.25 per 1M tokens. Source:
+    OpenRouter model list, 2026-12-08'
+- id: story-3-model-listed
+  fact: 'Google: Gemma 4 26B A4B (TEE) was just added to OpenRouter''s model list. Source: OpenRouter
+    model list, 2026-12-08'
+- id: story-4-model-listed
+  fact: 'Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch) was just added to OpenRouter''s
+    model list. Source: OpenRouter model list, 2026-12-08'
+- id: story-5-free-model-removed
+  fact: 'Baidu: ERNIE-5.5-Flash-Preview (free) was removed from OpenRouter''s free models. Source: OpenRouter
+    model list, 2026-12-08'
+claims:
+- id: story-1
+  text: 'Thinking Machines: Inkling 2 Mini input price drops 59% on OpenRouter: $0.06 to $0.02 per 1M
+    tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/thinkingmachines/inkling-2-mini'
+  verified: true
+- id: story-2
+  text: 'NVIDIA: Nemotron 3 Ultra input price drops 50% on OpenRouter: $0.50 to $0.25 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b'
+  verified: true
+- id: story-3
+  text: 'Google: Gemma 4 26B A4B (TEE) was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/google/gemma-4-26b-a4b-it:tee'
+  verified: true
+- id: story-4
+  text: 'Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch) was just added to OpenRouter''s
+    model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/google/gemini-3.1-flash-lite-image:batch'
+  verified: true
+- id: story-5
+  text: 'Baidu: ERNIE-5.5-Flash-Preview (free) was removed from OpenRouter''s free models'
+  evidence: 'OpenRouter model list: https://openrouter.ai/baidu/ernie-5.5-flash-preview:free'
+  verified: true
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []
