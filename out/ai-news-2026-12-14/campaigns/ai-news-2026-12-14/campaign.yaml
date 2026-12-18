@@ -1,0 +1,19 @@
+tool: ai-news-2026-12-14
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/nvidia/nemotron-3.5-lightning
+  s2: https://openrouter.ai/meta/muse-glimmer-30b
+  s3: https://openrouter.ai/google/gemini-nano-banana-2.1:batch
+  s4: https://openrouter.ai/qwen/qwen4-35b-a3b:tee
+  s5: https://twitter.com/echinaceous/status/2130878499208724658
+utm:
+  medium: social
+  campaign: ai-news-2026-12-14
+schedule: []
