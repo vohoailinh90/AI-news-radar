@@ -1,0 +1,61 @@
+slug: ai-news-2026-12-18
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-12-18, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-12-18'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'Reflection: Beam 1.0 501B A23B input price drops 58% on OpenRouter: $0.30 to $0.12 per 1M tokens.
+    Source: OpenRouter model list, 2026-12-17'
+- id: story-2-price-drop
+  fact: 'NVIDIA: Nemotron 3 Ultra input price drops 40% on OpenRouter: $0.50 to $0.30 per 1M tokens. Source:
+    OpenRouter model list, 2026-12-17'
+- id: story-3-model-listed
+  fact: 'Mistral: Mistral 5 Flash was just added to OpenRouter''s model list. Source: OpenRouter model
+    list, 2026-12-17'
+- id: story-4-model-listed
+  fact: 'Mistral: Mistral 5 Nano was just added to OpenRouter''s model list. Source: OpenRouter model
+    list, 2026-12-17'
+- id: story-5-new-feature
+  fact: 'Claude Code changelog 2.1.352: Added Rust to the /claude-api skill: in Rust projects, Claude
+    now uses the Anthropic SDK for Rust instead of suggesting cURL. Source: Claude Code changelog, 2026-12-17'
+claims:
+- id: story-1
+  text: 'Reflection: Beam 1.0 501B A23B input price drops 58% on OpenRouter: $0.30 to $0.12 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/reflection/beam-1.0-501b-a23b'
+  verified: true
+- id: story-2
+  text: 'NVIDIA: Nemotron 3 Ultra input price drops 40% on OpenRouter: $0.50 to $0.30 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b'
+  verified: true
+- id: story-3
+  text: 'Mistral: Mistral 5 Flash was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/mistralai/mistral-5-flash'
+  verified: true
+- id: story-4
+  text: 'Mistral: Mistral 5 Nano was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/mistralai/mistral-5-nano'
+  verified: true
+- id: story-5
+  text: 'Claude Code changelog 2.1.352: Added Rust to the /claude-api skill: in Rust projects, Claude
+    now uses the Anthropic SDK for Rust instead of suggesting cURL'
+  evidence: 'Claude Code changelog: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md'
+  verified: true
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []

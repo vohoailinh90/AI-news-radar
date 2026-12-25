@@ -1,0 +1,61 @@
+slug: ai-news-2026-12-24
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-12-24, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-12-24'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'DeepSeek: DeepSeek V4.1 Flash 1214 input price drops 93% on OpenRouter: $0.15 to $0.01 per 1M
+    tokens. Source: OpenRouter model list, 2026-12-23'
+- id: story-2-price-drop
+  fact: 'DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) input price drops 62% on OpenRouter: $0.55 to $0.21
+    per 1M tokens. Source: OpenRouter model list, 2026-12-23'
+- id: story-3-model-listed
+  fact: 'Google: Nano Banana 3 (batch) was just added to OpenRouter''s model list. Source: OpenRouter
+    model list, 2026-12-23'
+- id: story-4-trending
+  fact: '[unconfirmed] Claude 5.6 kills guaranteed JSON outputs and bills you when it fails. Source: Hacker
+    News, 2026-12-23'
+- id: story-5-trending
+  fact: '[unconfirmed] Claude Opus 5.6 requires data retention by default. Source: Hacker News, 2026-12-22'
+claims:
+- id: story-1
+  text: 'DeepSeek: DeepSeek V4.1 Flash 1214 input price drops 93% on OpenRouter: $0.15 to $0.01 per 1M
+    tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214'
+  verified: true
+- id: story-2
+  text: 'DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) input price drops 62% on OpenRouter: $0.55 to $0.21
+    per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee'
+  verified: true
+- id: story-3
+  text: 'Google: Nano Banana 3 (batch) was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/google/gemini-nano-banana-3:batch'
+  verified: true
+- id: story-4
+  text: '[unconfirmed] Claude 5.6 kills guaranteed JSON outputs and bills you when it fails'
+  evidence: 'Hacker News: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html'
+  verified: false
+- id: story-5
+  text: '[unconfirmed] Claude Opus 5.6 requires data retention by default'
+  evidence: 'Hacker News: https://claude.com/changelog/claude-opus-5-6-data-retention'
+  verified: false
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []

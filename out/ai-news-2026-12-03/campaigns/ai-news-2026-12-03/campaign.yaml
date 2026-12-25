@@ -1,0 +1,19 @@
+tool: ai-news-2026-12-03
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/minimax/minimax-m3.1-flash
+  s2: https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd
+  s3: https://openrouter.ai/scaledown/toolcall:free
+  s4: https://openrouter.ai/particle-ai/particle-1:free
+  s5: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+utm:
+  medium: social
+  campaign: ai-news-2026-12-03
+schedule: []
