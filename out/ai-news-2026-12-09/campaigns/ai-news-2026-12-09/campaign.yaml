@@ -1,0 +1,19 @@
+tool: ai-news-2026-12-09
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/deepseek/deepseek-v4-pro-0813
+  s2: https://openrouter.ai/minimax/minimax-m3.1-flash
+  s3: https://openrouter.ai/meta/muse-ember-1.1:free
+  s4: https://openrouter.ai/google/gemma-4-31b-it:tee
+  s5: https://openrouter.ai/google/gemini-nano-banana-3
+utm:
+  medium: social
+  campaign: ai-news-2026-12-09
+schedule: []

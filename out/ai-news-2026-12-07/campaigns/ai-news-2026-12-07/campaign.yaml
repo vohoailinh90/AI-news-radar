@@ -1,0 +1,19 @@
+tool: ai-news-2026-12-07
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/z-ai/glm-5.3-flash
+  s2: https://openrouter.ai/google/gemma-4-26b-a4b-it
+  s3: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi
+  s4: https://openrouter.ai/anthropic/claude-mythos-5.2
+  s5: https://openrouter.ai/openai/gpt-5.6-cyber
+utm:
+  medium: social
+  campaign: ai-news-2026-12-07
+schedule: []
