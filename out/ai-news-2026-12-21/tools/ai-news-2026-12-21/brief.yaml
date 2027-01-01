@@ -1,0 +1,59 @@
+slug: ai-news-2026-12-21
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-12-21, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-12-21'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'OpenAI: gpt-oss-120b input price drops 59% on OpenRouter: $0.09 to $0.04 per 1M tokens. Source:
+    OpenRouter model list, 2026-12-19'
+- id: story-2-price-drop
+  fact: 'Z: GLM 5 input price drops 40% on OpenRouter: $1.00 to $0.60 per 1M tokens. Source: OpenRouter
+    model list, 2026-12-19'
+- id: story-3-model-listed
+  fact: 'Google: Gemini Helium was just added to OpenRouter''s model list. Source: OpenRouter model list,
+    2026-12-18'
+- id: story-4-trending
+  fact: '[unconfirmed] Don''t pay Claude API rates. Source: Hacker News, 2026-12-19'
+- id: story-5-trending
+  fact: '[unconfirmed] Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash - 812 token/s. Source: Hacker
+    News, 2026-12-20'
+claims:
+- id: story-1
+  text: 'OpenAI: gpt-oss-120b input price drops 59% on OpenRouter: $0.09 to $0.04 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/openai/gpt-oss-120b'
+  verified: true
+- id: story-2
+  text: 'Z: GLM 5 input price drops 40% on OpenRouter: $1.00 to $0.60 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/z-ai/glm-5'
+  verified: true
+- id: story-3
+  text: 'Google: Gemini Helium was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/google/gemini-helium'
+  verified: true
+- id: story-4
+  text: '[unconfirmed] Don''t pay Claude API rates'
+  evidence: 'Hacker News: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html'
+  verified: false
+- id: story-5
+  text: '[unconfirmed] Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash - 812 token/s'
+  evidence: 'Hacker News: https://compute.cheap/models/deepseek-v4-1-flash'
+  verified: false
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []

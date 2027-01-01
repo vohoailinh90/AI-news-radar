@@ -1,0 +1,60 @@
+slug: ai-news-2026-12-27
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-12-27, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-12-27'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'MoonshotAI: Kimi K3.1 Pro (TEE) input price drops 50% on OpenRouter: $4.00 to $2.00 per 1M tokens.
+    Source: OpenRouter model list, 2026-12-26'
+- id: story-2-price-drop
+  fact: 'Google: Gemma 4 31B input price drops 22% on OpenRouter: $0.09 to $0.07 per 1M tokens. Source:
+    OpenRouter model list, 2026-12-26'
+- id: story-3-model-listed
+  fact: 'Mistral: Mistral Nemo (TEE) was just added to OpenRouter''s model list. Source: OpenRouter model
+    list, 2026-12-26'
+- id: story-4-model-listed
+  fact: 'Qwen: Qwen3 30B A3B Instruct 2507 (TEE) was just added to OpenRouter''s model list. Source: OpenRouter
+    model list, 2026-12-26'
+- id: story-5-trending
+  fact: '[unconfirmed] If using Opus 5.6, check your projects and skills with a different provider. Source:
+    Hacker News, 2026-12-26'
+claims:
+- id: story-1
+  text: 'MoonshotAI: Kimi K3.1 Pro (TEE) input price drops 50% on OpenRouter: $4.00 to $2.00 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee'
+  verified: true
+- id: story-2
+  text: 'Google: Gemma 4 31B input price drops 22% on OpenRouter: $0.09 to $0.07 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/google/gemma-4-31b-it'
+  verified: true
+- id: story-3
+  text: 'Mistral: Mistral Nemo (TEE) was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/mistralai/mistral-nemo:tee'
+  verified: true
+- id: story-4
+  text: 'Qwen: Qwen3 30B A3B Instruct 2507 (TEE) was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507:tee'
+  verified: true
+- id: story-5
+  text: '[unconfirmed] If using Opus 5.6, check your projects and skills with a different provider'
+  evidence: 'Hacker News: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/'
+  verified: false
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []

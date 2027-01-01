@@ -1,0 +1,19 @@
+tool: ai-news-2027-01-02
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/openai/gpt-oss-safeguard-20b
+  s2: https://openrouter.ai/qwen/qwen3.6-27b
+  s3: https://github.com/openai/codex/issues/71902
+  s4: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
+  s5: https://openrouter.ai/river/river-1-base
+utm:
+  medium: social
+  campaign: ai-news-2027-01-02
+schedule: []
