@@ -1,0 +1,19 @@
+tool: ai-news-2026-12-27
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee
+  s2: https://openrouter.ai/google/gemma-4-31b-it
+  s3: https://openrouter.ai/mistralai/mistral-nemo:tee
+  s4: https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507:tee
+  s5: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
+utm:
+  medium: social
+  campaign: ai-news-2026-12-27
+schedule: []

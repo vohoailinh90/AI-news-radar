@@ -1,0 +1,19 @@
+tool: ai-news-2027-01-01
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/qwen/qwen4-35b-a3b
+  s2: https://openrouter.ai/google/gemma-4-31b-it
+  s3: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+  s4: https://github.com/DavidBellamy/claude-sift-beacon-evidence
+  s5: https://openrouter.ai/z-ai/glm-5.4:tee
+utm:
+  medium: social
+  campaign: ai-news-2027-01-01
+schedule: []

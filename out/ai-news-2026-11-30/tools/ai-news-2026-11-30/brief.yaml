@@ -1,0 +1,61 @@
+slug: ai-news-2026-11-30
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-11-30, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-11-30'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'Z: GLM 4.7 input price drops 33% on OpenRouter: $0.60 to $0.40 per 1M tokens. Source: OpenRouter
+    model list, 2026-11-30'
+- id: story-2-price-drop
+  fact: 'Z: GLM 5.3 Flash input price drops 30% on OpenRouter: $0.15 to $0.10 per 1M tokens. Source: OpenRouter
+    model list, 2026-11-30'
+- id: story-3-trending
+  fact: '[unconfirmed] Google account banned due to Gemini usage?. Source: Hacker News, 2026-11-29'
+- id: story-4-trending
+  fact: '[unconfirmed] Your family should have a shared two-factor authentication code. Source: Hacker
+    News, 2026-11-29'
+- id: story-5-new-feature
+  fact: 'Claude Code changelog 2.1.331: Added gen_ai.usage.*, gen_ai.response.model and gen_ai.operation
+    to claude_code.llm_request trace spans; gen_ai.usage.input_tokens includes prompt cache tokens. Source:
+    Claude Code changelog, 2026-11-24'
+claims:
+- id: story-1
+  text: 'Z: GLM 4.7 input price drops 33% on OpenRouter: $0.60 to $0.40 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/z-ai/glm-4.7'
+  verified: true
+- id: story-2
+  text: 'Z: GLM 5.3 Flash input price drops 30% on OpenRouter: $0.15 to $0.10 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/z-ai/glm-5.3-flash'
+  verified: true
+- id: story-3
+  text: '[unconfirmed] Google account banned due to Gemini usage?'
+  evidence: 'Hacker News: https://twitter.com/complex_maths/status/2126864616538165581'
+  verified: false
+- id: story-4
+  text: '[unconfirmed] Your family should have a shared two-factor authentication code'
+  evidence: 'Hacker News: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/'
+  verified: false
+- id: story-5
+  text: 'Claude Code changelog 2.1.331: Added gen_ai.usage.*, gen_ai.response.model and gen_ai.operation
+    to claude_code.llm_request trace spans; gen_ai.usage.input_tokens includes prompt cache tokens'
+  evidence: 'Claude Code changelog: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md'
+  verified: true
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []

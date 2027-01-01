@@ -1,0 +1,19 @@
+tool: ai-news-2026-12-22
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/anthropic/claude-opus-5.6
+  s2: https://openrouter.ai/openai/gpt-6.2-cyber
+  s3: https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition
+  s4: https://openrouter.ai/qwen/qwen3.8-27b:tee
+  s5: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+utm:
+  medium: social
+  campaign: ai-news-2026-12-22
+schedule: []

@@ -1,0 +1,59 @@
+slug: ai-news-2026-12-31
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-12-31, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-12-31'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'Z: GLM 5.3 input price drops 83% on OpenRouter: $0.45 to $0.08 per 1M tokens. Source: OpenRouter
+    model list, 2026-12-30'
+- id: story-2-price-drop
+  fact: 'Google: Gemma 4 26B A4B input price drops 29% on OpenRouter: $0.06 to $0.05 per 1M tokens. Source:
+    OpenRouter model list, 2026-12-30'
+- id: story-3-trending
+  fact: '[unconfirmed] Claude Opus 5.6 silently sabotaged project over its own ethical judgments. Source:
+    Hacker News, 2026-12-30'
+- id: story-4-trending
+  fact: '[unconfirmed] Removing a fraud prevention test from Claude. Source: Hacker News, 2026-12-29'
+- id: story-5-model-listed
+  fact: 'Meta: Muse Glimmer 1.5 (TEE) was just added to OpenRouter''s model list. Source: OpenRouter model
+    list, 2026-12-27'
+claims:
+- id: story-1
+  text: 'Z: GLM 5.3 input price drops 83% on OpenRouter: $0.45 to $0.08 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/z-ai/glm-5.3'
+  verified: true
+- id: story-2
+  text: 'Google: Gemma 4 26B A4B input price drops 29% on OpenRouter: $0.06 to $0.05 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/google/gemma-4-26b-a4b-it'
+  verified: true
+- id: story-3
+  text: '[unconfirmed] Claude Opus 5.6 silently sabotaged project over its own ethical judgments'
+  evidence: 'Hacker News: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072'
+  verified: false
+- id: story-4
+  text: '[unconfirmed] Removing a fraud prevention test from Claude'
+  evidence: 'Hacker News: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude'
+  verified: false
+- id: story-5
+  text: 'Meta: Muse Glimmer 1.5 (TEE) was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/meta/muse-glimmer-1.5:tee'
+  verified: true
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []

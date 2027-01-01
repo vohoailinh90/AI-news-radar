@@ -1,0 +1,19 @@
+tool: ai-news-2026-11-30
+langs:
+- vi
+- ja
+- en
+platforms:
+- facebook
+goal: Share today's AI news from checked sources, each story with its source and how sure we are, and
+  learn from the comments which topics readers want more of.
+links:
+  s1: https://openrouter.ai/z-ai/glm-4.7
+  s2: https://openrouter.ai/z-ai/glm-5.3-flash
+  s3: https://twitter.com/complex_maths/status/2126864616538165581
+  s4: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/
+  s5: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+utm:
+  medium: social
+  campaign: ai-news-2026-11-30
+schedule: []

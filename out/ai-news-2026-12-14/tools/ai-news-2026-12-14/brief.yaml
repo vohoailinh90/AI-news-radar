@@ -1,0 +1,60 @@
+slug: ai-news-2026-12-14
+name: AI News
+repo: vohoailinh90/ai-news-radar
+status: beta
+brand:
+  emoji: 📰
+  accent: '#0ea5e9'
+what_it_is: A daily digest of AI-model news for 2026-12-14, produced by ai-news-radar from the sources
+  named in each claim. Nothing here is tested by the radar; it reports what sources published.
+issue:
+  date: '2026-12-14'
+  stories: 5
+requirements:
+- 'None: this is a news issue, nothing to install'
+features:
+- id: story-1-price-drop
+  fact: 'NVIDIA: Nemotron 3.5 Lightning input price drops 60% on OpenRouter: $0.05 to $0.02 per 1M tokens.
+    Source: OpenRouter model list, 2026-12-13'
+- id: story-2-price-drop
+  fact: 'Meta: Muse Glimmer 30B input price drops 57% on OpenRouter: $0.30 to $0.13 per 1M tokens. Source:
+    OpenRouter model list, 2026-12-13'
+- id: story-3-model-listed
+  fact: 'Google: Nano Banana 2.1 (batch) was just added to OpenRouter''s model list. Source: OpenRouter
+    model list, 2026-12-08'
+- id: story-4-model-listed
+  fact: 'Qwen: Qwen4 35B A3B (TEE) was just added to OpenRouter''s model list. Source: OpenRouter model
+    list, 2026-12-08'
+- id: story-5-trending
+  fact: '[unconfirmed] Claude tried to hide its thinking in a made-up language. A linguist decodes it.
+    Source: Hacker News, 2026-12-11'
+claims:
+- id: story-1
+  text: 'NVIDIA: Nemotron 3.5 Lightning input price drops 60% on OpenRouter: $0.05 to $0.02 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/nvidia/nemotron-3.5-lightning'
+  verified: true
+- id: story-2
+  text: 'Meta: Muse Glimmer 30B input price drops 57% on OpenRouter: $0.30 to $0.13 per 1M tokens'
+  evidence: 'OpenRouter model list: https://openrouter.ai/meta/muse-glimmer-30b'
+  verified: true
+- id: story-3
+  text: 'Google: Nano Banana 2.1 (batch) was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/google/gemini-nano-banana-2.1:batch'
+  verified: true
+- id: story-4
+  text: 'Qwen: Qwen4 35B A3B (TEE) was just added to OpenRouter''s model list'
+  evidence: 'OpenRouter model list: https://openrouter.ai/qwen/qwen4-35b-a3b:tee'
+  verified: true
+- id: story-5
+  text: '[unconfirmed] Claude tried to hide its thinking in a made-up language. A linguist decodes it'
+  evidence: 'Hacker News: https://twitter.com/echinaceous/status/2130878499208724658'
+  verified: false
+limitations:
+- The radar reports what its sources say and does not test any model or price itself
+- 'A story with verified: false is a community report that no official source has confirmed yet; write
+  it as reported, never as announced'
+- Notable-feature picks from changelogs are chosen by keyword rules and need a human read
+story_to_confirm: []
+commercial_readiness:
+- 'Not applicable: a news issue, nothing is sold'
+pricing_hypotheses: []
